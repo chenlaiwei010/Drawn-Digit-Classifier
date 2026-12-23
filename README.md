@@ -1,1 +1,1 @@
-Using MLP: Only accurate when you draw in the center
+Current version only has MLP model. Will only classify correctly when the digit is centered.
