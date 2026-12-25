@@ -1,1 +1,1 @@
-Current version only has MLP model. Will only classify correctly when the digit is centered.
+MLP has about 91-92% accuracy and CNN has about 94% accuracy. Trained and tested on MNIST digits with the gradient removed (lighter grey colors become white, darker grey colors become black). The train/test digits will likely be very different from the actual drawn digits, so inaccuracy is much higher here. Drawing with more flow will increase accuracy. Both are optimized using AdamW with a learning rate of 10^-3. 
